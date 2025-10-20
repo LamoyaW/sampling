@@ -40,30 +40,40 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `# 1`
 
 Describe the purpose of your survey:
 ```
 write your answer here...
-```
+```The purpose of the survey is to assess employee experiences at a large tech firm, focusing on entry and low-level positions. It will look at the factors leading to a high turnover rate and suggest changes to improve employee satisfaction and retention.
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
 write your answer here...
-```
+The target population for this survey is all employees from all departments at the tech firm. Employee email addresses obtained from Human Resources department will serve as the sampling frame. A stratified sampling strategy will be used, with departments as sampling units. This allows employees from each department to be proportionally represented and allows comparisons across the organization. Within each department, data collection and analysis will focus on each entry- and low-level employee as an observational unit. Stratification by department will help to uncover patterns within the departments that greatest impact employee experiences. 
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your current role?
+
+2. How would you rate your work environment? 1 (Very Poor) – 5 (Excellent)
+
+3. Do you feel you are fairly compensated for your work? Yes / No / Unsure
+
+4. Do you have access to the resources and tools you need to perform your job effectively? Yes / No / Unsure
+
+5. How would you rate communication and collaboration within your current team? 1 (Very Poor) – 5 (Excellent)
+
+6. How often do you receive constructive feedback on your performance? Regularly / Occasionally / Rarely / Never
+
+7. Do you feel supported in your current role? Yes / No / Unsure
+
+8. Which of the following best describes your manager’s leadership style? Micromanaging / Unsupportive / Balanced / Supportive
+
+9. Do you have a clear understanding of how to advance your career within the organization? Yes / No / Unsure
+
+10. Is there anything else you would like to share about your experience working here?
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -72,6 +82,52 @@ Identify and describe survey features:
 
 ```
 write your answer here
+1. Sample type used stratification,
+
+2. Sample size was 16,149 individuals.
+
+3. Target population included all persons 15 years of age and older in Canada, excluding: residents of Yukon, Northwest Territories and Nunavut and full-time residents of institutions. 
+
+4. Sampling frame used several linked sources including: Census of population, administrative data files and billing files. 
+
+5. Survey mode(s): self-completed questionnaire and computer assisted telephone interview.
+
+6. Timeline: September to December, 2018
+
+7. Response rate was 41.9%
+
+8. Weights: 
+- Household weights 
+- Factor 1 
+- Person weight 
+- Adjustment of person weights:
+ for rejective sampling, 
+ to external totals, 
+ Stratum adjustment, 
+ Income adjustment, 
+ Province-age-sex adjustment, 
+ Ranking ratio adjustments, 
+- Final person weight
+
+9. Data processing included:
+Data capture using electronic questionnaire(rEQ) and interview with respondent by telephone(iEQ) questionnaire on the same data capture system which allowed a valid range of codes for each question, built in edits and automatic flow. The data output was encrypted and transmitted to Ottawa.
+Coding: Write-in question were coded with existing categories where possible, then grouped into new categories or left as "other-specify" (if existing categories did not match or frequencies were too small to create a new category). Where possible coding followed standard classification systems used by General social Survey and Statistics Canada't harmonized content program.
+Edits: daily survey transmissions of survey records were combined to create 'raw' survey file. 
+
+10. Cleaning, imputation, etc: 
+-Identification and elimination of duplicate records. -Dropped Non-response and out-of-scope records.  
+-Missing or incorrect information in a few cases were corrected deterministically or imputed from other information on the questionnaire. 
+-Coding for 'on path', 'off path', 'Not stated' and 'valid skip' questions based on response flow.
+-Combined variables either collapsing of categories or combining two or more variable to create a new variable. -Donation perturbation and rounding.
+
+11. Sources of error:
+-Sampling error due to sample design estimates that are subject to some amount of variability. 
+-Item and partial non-repsonse being imputed. 
+-New GSS frame required an adjustment in the methodology used to calculate the response rate.
+
+12. Limitations, known biases, etc: - "Cell phone only" households were added to the frame. The addition of internet modes of data collection and changes to the questionnaire
+
+13. Link to documentation and any additional sources used: https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip
 ```
 
 ## Rubric
